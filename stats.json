@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-01T02:51:29Z",
+  "generated": "2026-12-02T03:16:39Z",
   "collected": 1500,
-  "round1_pass": 80,
-  "round2_pass": 78,
-  "round3_pass": 78,
+  "round1_pass": 82,
+  "round2_pass": 81,
+  "round3_pass": 79,
   "published": 40,
   "proxies": {
-    "ss": 22,
-    "vmess": 6,
-    "vless": 12
+    "ss": 15,
+    "vmess": 11,
+    "vless": 14
   },
-  "fastest_ms": 28
+  "fastest_ms": 38
 }
