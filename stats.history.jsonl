@@ -32,3 +32,4 @@
 {"generated": "2026-12-10T03:30:38Z", "collected": 1500, "round1_pass": 59, "round2_pass": 58, "round3_pass": 58, "published": 40, "proxies": {"ss": 20, "vmess": 14, "vless": 6}, "fastest_ms": 94}
 {"generated": "2026-12-10T23:19:18Z", "collected": 1500, "round1_pass": 68, "round2_pass": 65, "round3_pass": 64, "published": 40, "proxies": {"ss": 28, "vmess": 7, "vless": 5}, "fastest_ms": 11}
 {"generated": "2026-12-11T15:33:59Z", "collected": 1500, "round1_pass": 65, "round2_pass": 58, "round3_pass": 56, "published": 40, "proxies": {"ss": 26, "vless": 4, "vmess": 10}, "fastest_ms": 42}
+{"generated": "2026-12-12T09:54:37Z", "collected": 1500, "round1_pass": 63, "round2_pass": 59, "round3_pass": 52, "published": 40, "proxies": {"vless": 5, "ss": 30, "vmess": 5}, "fastest_ms": 49}
