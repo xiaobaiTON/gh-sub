@@ -3,107 +3,125 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - name: "SS-01-38.143.66.204"
+  - name: "SS-01-172.111.38.241"
     type: ss
-    server: 38.143.66.204
+    server: 172.111.38.241
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "SS-02-45.89.173.210"
+  - name: "SS-02-23.154.136.86"
     type: ss
-    server: 45.89.173.210
+    server: 23.154.136.86
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "SS-03-45.43.206.162"
+  - name: "SS-03-172.111.38.114"
     type: ss
-    server: 45.43.206.162
+    server: 172.111.38.114
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "SS-04-91.219.212.162"
+  - name: "SS-04-172.111.38.45"
     type: ss
-    server: 91.219.212.162
+    server: 172.111.38.45
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "SS-05-139.64.165.6"
+  - name: "SS-05-23.154.136.167"
     type: ss
-    server: 139.64.165.6
+    server: 23.154.136.167
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "SS-06-176.126.194.27"
+  - name: "SS-06-38.91.100.50"
     type: ss
-    server: 176.126.194.27
+    server: 38.91.100.50
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "VLESS-07-185.204.92.16"
+  - name: "VLESS-07-142.202.49.103"
     type: vless
-    server: 185.204.92.16
+    server: 142.202.49.103
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: tcp
     tls: true
     servername: "cloudflare.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "random"
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
     flow: "xtls-rprx-vision"
-  - name: "VMESS-08-139.64.165.146"
-    type: vmess
-    server: 139.64.165.146
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-    network: tcp
-  - name: "VMESS-09-76.9.109.17"
-    type: vmess
-    server: 76.9.109.17
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-    network: tcp
-  - name: "VMESS-10-23.150.152.65"
-    type: vmess
-    server: 23.150.152.65
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-    network: tcp
-  - name: "VLESS-11-23.238.110.6"
+  - name: "VLESS-08-216.106.176.28"
     type: vless
-    server: 23.238.110.6
-    port: 443
-    uuid: "052ff513-0ecd-42cd-b724-190fb42c67b4"
+    server: 216.106.176.28
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: tcp
     tls: true
-    servername: "apple.com"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "SS-09-38.91.100.114"
+    type: ss
+    server: 38.91.100.114
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "SS-10-67.220.85.175"
+    type: ss
+    server: 67.220.85.175
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "SS-11-67.220.85.198"
+    type: ss
+    server: 67.220.85.198
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "SS-12-38.91.101.98"
+    type: ss
+    server: 38.91.101.98
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "SS-13-66.163.123.106"
+    type: ss
+    server: 66.163.123.106
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "VLESS-14-173.232.186.16"
+    type: vless
+    server: 173.232.186.16
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: tcp
+    tls: true
+    servername: "cloudflare.com"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "1_CSS7nA3U8kSSv58ByLZ00QiWviEabgHdH6KpjwBTs"
-      short-id: "b53f8b8c"
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
     flow: "xtls-rprx-vision"
-  - name: "VLESS-12-45.43.206.133"
+  - name: "VLESS-15-142.202.49.69"
     type: vless
-    server: 45.43.206.133
+    server: 142.202.49.69
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: tcp
@@ -114,213 +132,207 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
     flow: "xtls-rprx-vision"
-  - name: "VMESS-13-158.173.4.208"
-    type: vmess
-    server: 158.173.4.208
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-    network: tcp
-  - name: "VMESS-14-45.43.192.44"
-    type: vmess
-    server: 45.43.192.44
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-    network: tcp
-  - name: "VLESS-15-176.126.194.34"
+  - name: "VLESS-16-173.232.186.7"
     type: vless
-    server: 176.126.194.34
+    server: 173.232.186.7
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: tcp
     tls: true
     servername: "cloudflare.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "random"
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
     flow: "xtls-rprx-vision"
-  - name: "SS-16-40.27.216.63"
+  - name: "SS-17-31.56.102.9"
     type: ss
-    server: 40.27.216.63
+    server: 31.56.102.9
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "VMESS-17-172.252.128.42"
+  - name: "SS-18-38.64.138.224"
+    type: ss
+    server: 38.64.138.224
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "SS-19-178.93.212.81"
+    type: ss
+    server: 178.93.212.81
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "SS-20-67.220.73.222"
+    type: ss
+    server: 67.220.73.222
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "SS-21-216.152.155.204"
+    type: ss
+    server: 216.152.155.204
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "SS-22-40.27.216.9"
+    type: ss
+    server: 40.27.216.9
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "VLESS-23-38.107.226.141"
+    type: vless
+    server: 38.107.226.141
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: tcp
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "VLESS-24-151.245.168.2"
+    type: vless
+    server: 151.245.168.2
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: tcp
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "SS-25-38.128.66.190"
+    type: ss
+    server: 38.128.66.190
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "VLESS-26-67.220.95.205"
+    type: vless
+    server: 67.220.95.205
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: tcp
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "SS-27-23.82.138.28"
+    type: ss
+    server: 23.82.138.28
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "SS-28-162.251.61.109"
+    type: ss
+    server: 162.251.61.109
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "SS-29-140.150.199.18"
+    type: ss
+    server: 140.150.199.18
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "SS-30-172.111.36.156"
+    type: ss
+    server: 172.111.36.156
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "SS-31-193.151.160.18"
+    type: ss
+    server: 193.151.160.18
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "SS-32-67.220.74.193"
+    type: ss
+    server: 67.220.74.193
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "VMESS-33-142.202.48.98"
     type: vmess
-    server: 172.252.128.42
-    port: 11371
+    server: 142.202.48.98
+    port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
     network: tcp
-  - name: "SS-18-95.173.217.115"
+  - name: "SS-34-142.202.48.119"
     type: ss
-    server: 95.173.217.115
+    server: 142.202.48.119
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "SS-19-67.220.73.147"
+  - name: "SS-35-67.220.73.147"
     type: ss
     server: 67.220.73.147
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "SS-20-178.93.212.135"
+  - name: "SS-36-173.232.182.90"
     type: ss
-    server: 178.93.212.135
+    server: 173.232.182.90
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "SS-21-178.93.212.189"
+  - name: "VMESS-37-176.116.32.17"
+    type: vmess
+    server: 176.116.32.17
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+    network: tcp
+  - name: "SS-38-38.128.66.237"
     type: ss
-    server: 178.93.212.189
+    server: 38.128.66.237
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "SS-22-178.93.212.108"
+  - name: "SS-39-38.114.121.171"
     type: ss
-    server: 178.93.212.108
+    server: 38.114.121.171
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "SS-23-178.93.212.162"
+  - name: "SS-40-162.251.60.26"
     type: ss
-    server: 178.93.212.162
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "SS-24-38.64.138.103"
-    type: ss
-    server: 38.64.138.103
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "SS-25-178.93.212.216"
-    type: ss
-    server: 178.93.212.216
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "SS-26-38.128.66.157"
-    type: ss
-    server: 38.128.66.157
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "SS-27-167.88.62.68"
-    type: ss
-    server: 167.88.62.68
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "SS-28-178.93.212.99"
-    type: ss
-    server: 178.93.212.99
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "SS-29-178.93.212.72"
-    type: ss
-    server: 178.93.212.72
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "SS-30-38.64.138.228"
-    type: ss
-    server: 38.64.138.228
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "SS-31-167.88.62.121"
-    type: ss
-    server: 167.88.62.121
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "SS-32-172.111.36.48"
-    type: ss
-    server: 172.111.36.48
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "SS-33-216.152.155.211"
-    type: ss
-    server: 216.152.155.211
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "SS-34-38.121.43.37"
-    type: ss
-    server: 38.121.43.37
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "SS-35-38.121.43.197"
-    type: ss
-    server: 38.121.43.197
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "SS-36-172.111.36.116"
-    type: ss
-    server: 172.111.36.116
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "SS-37-38.121.43.33"
-    type: ss
-    server: 38.121.43.33
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "SS-38-67.220.71.124"
-    type: ss
-    server: 67.220.71.124
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "SS-39-172.111.38.151"
-    type: ss
-    server: 172.111.38.151
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "SS-40-208.110.83.234"
-    type: ss
-    server: 208.110.83.234
+    server: 162.251.60.26
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -332,56 +344,56 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - "SS-01-38.143.66.204"
-      - "SS-02-45.89.173.210"
-      - "SS-03-45.43.206.162"
-      - "SS-04-91.219.212.162"
-      - "SS-05-139.64.165.6"
-      - "SS-06-176.126.194.27"
-      - "VLESS-07-185.204.92.16"
-      - "VMESS-08-139.64.165.146"
-      - "VMESS-09-76.9.109.17"
-      - "VMESS-10-23.150.152.65"
-      - "VLESS-11-23.238.110.6"
-      - "VLESS-12-45.43.206.133"
-      - "VMESS-13-158.173.4.208"
-      - "VMESS-14-45.43.192.44"
-      - "VLESS-15-176.126.194.34"
-      - "SS-16-40.27.216.63"
-      - "VMESS-17-172.252.128.42"
-      - "SS-18-95.173.217.115"
-      - "SS-19-67.220.73.147"
-      - "SS-20-178.93.212.135"
-      - "SS-21-178.93.212.189"
-      - "SS-22-178.93.212.108"
-      - "SS-23-178.93.212.162"
-      - "SS-24-38.64.138.103"
-      - "SS-25-178.93.212.216"
-      - "SS-26-38.128.66.157"
-      - "SS-27-167.88.62.68"
-      - "SS-28-178.93.212.99"
-      - "SS-29-178.93.212.72"
-      - "SS-30-38.64.138.228"
-      - "SS-31-167.88.62.121"
-      - "SS-32-172.111.36.48"
-      - "SS-33-216.152.155.211"
-      - "SS-34-38.121.43.37"
-      - "SS-35-38.121.43.197"
-      - "SS-36-172.111.36.116"
-      - "SS-37-38.121.43.33"
-      - "SS-38-67.220.71.124"
-      - "SS-39-172.111.38.151"
-      - "SS-40-208.110.83.234"
+      - "SS-01-172.111.38.241"
+      - "SS-02-23.154.136.86"
+      - "SS-03-172.111.38.114"
+      - "SS-04-172.111.38.45"
+      - "SS-05-23.154.136.167"
+      - "SS-06-38.91.100.50"
+      - "VLESS-07-142.202.49.103"
+      - "VLESS-08-216.106.176.28"
+      - "SS-09-38.91.100.114"
+      - "SS-10-67.220.85.175"
+      - "SS-11-67.220.85.198"
+      - "SS-12-38.91.101.98"
+      - "SS-13-66.163.123.106"
+      - "VLESS-14-173.232.186.16"
+      - "VLESS-15-142.202.49.69"
+      - "VLESS-16-173.232.186.7"
+      - "SS-17-31.56.102.9"
+      - "SS-18-38.64.138.224"
+      - "SS-19-178.93.212.81"
+      - "SS-20-67.220.73.222"
+      - "SS-21-216.152.155.204"
+      - "SS-22-40.27.216.9"
+      - "VLESS-23-38.107.226.141"
+      - "VLESS-24-151.245.168.2"
+      - "SS-25-38.128.66.190"
+      - "VLESS-26-67.220.95.205"
+      - "SS-27-23.82.138.28"
+      - "SS-28-162.251.61.109"
+      - "SS-29-140.150.199.18"
+      - "SS-30-172.111.36.156"
+      - "SS-31-193.151.160.18"
+      - "SS-32-67.220.74.193"
+      - "VMESS-33-142.202.48.98"
+      - "SS-34-142.202.48.119"
+      - "SS-35-67.220.73.147"
+      - "SS-36-173.232.182.90"
+      - "VMESS-37-176.116.32.17"
+      - "SS-38-38.128.66.237"
+      - "SS-39-38.114.121.171"
+      - "SS-40-162.251.60.26"
   - name: "FALLBACK"
     type: fallback
     url: "https://www.gstatic.com/generate_204"
     interval: 300
     proxies:
       - "AUTO"
-      - "SS-01-38.143.66.204"
-      - "SS-02-45.89.173.210"
-      - "SS-03-45.43.206.162"
-      - "SS-04-91.219.212.162"
-      - "SS-05-139.64.165.6"
+      - "SS-01-172.111.38.241"
+      - "SS-02-23.154.136.86"
+      - "SS-03-172.111.38.114"
+      - "SS-04-172.111.38.45"
+      - "SS-05-23.154.136.167"
 rules:
   - MATCH,FALLBACK
