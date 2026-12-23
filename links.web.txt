@@ -229,13 +229,8 @@ hysteria2://password@host:port
 vmess://、ss://、trojan://、vless://
 trojan://password@example.com:443?sni=example.com&allowInsecure=0#日本02
 vless://11111111-2222-3333-4444-555555555555@example.com:443?type=ws&security=tls&sni=example.com&path=%2Fws#美国03
-vless://UUID@YOUR_IP:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.microsoft.com&fp=chrome&pbk=PUBLIC_KEY&sid=SHORT_ID#Xray
-vless://”开头，包含了节点IP、UUID、流控、安全传输协议、SNI、Public
-vmess://eyJhZGQiOiJ4eHgueHl6IiwiYWlkIjoiMCIsImhvc3QiOiIiLCJpZCI6IjEyMzQ1NiIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6IjQ0MyIsInBzIjoi6I635Y+W5pa55byP5pyN5YqhIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
-ss://YWVzLTEyOC1nY206dGVzdA@ss.example.com:8388#Demo-SS
-trojan://test@trojan.example.com:443#Demo-Trojan
-ss://YWVzLTEyOC1nY206dGVzdA@ss.example.com:8388#Demo
-vmess://base64(配置信息
+vmess://base64(Configuration
+ss://base64(Configuration
 vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIuekuuS+iyIsDQogICJhZGQiOiAiMTkyLjE2OC4xLjEiLA0KICAicG9ydCI6ICI0MzIxIiwNCiAgImlkIjogImQ3NzFkODlhLTliZWQtNDc2Ny1hNjlkLTE5NjJkY2MyZTY3YyIsDQogICJhaWQiOiAiNjQiLA0KICAibmV0IjogIndzIiwNCiAgInR5cGUiOiAibm9uZSIsDQogICJob3N0IjogIiIsDQogICJwYXRoIjogIi9leGFtcGxlIiwNCiAgInRscyI6ICIiDQp9
 vmess://56S65L6LID0gdm1lc3MsMTkyLjE2OC4xLjEsNDMyMSxub25lLCJkNzcxZDg5YS05YmVkLTQ3NjctYTY5ZC0xOTYyZGNjMmU2N2MiLG92ZXItdGxzPWZhbHNlLHRscy1ob3N0PSxjZXJ0aWZpY2F0ZT0xLG9iZnM9d3Msb2Jmcy1wYXRoPSIvZXhhbXBsZSJvYmZzLWhlYWRlcj0iSG9zdDoi
 vmess://后面这一串东西是不是也是通过base64加密得到的密文呢，那就解密试试吧
