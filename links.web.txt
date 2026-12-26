@@ -220,5 +220,17 @@ vless://1893673b-0802-445a-9b0e-7de8d9991359@khaneh.berozsho.click:443?encryptio
 vless://UUID@server.example.com:443?security=tls&sni=edge.example.com#我的节点
 vless://UUID@YOUR_IP:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.microsoft.com&fp=chrome&pbk=PUBLIC_KEY&sid=SHORT_ID#Xray
 vless://”开头，包含了节点IP、UUID、流控、安全传输协议、SNI、Public
+ss://base64(method:password)@host:port#备注
+ss://base64(method:password@host:port)#备注
+trojan://密码@域名:443?sni=域名&allowInsecure=1#备注
+vmess://、vless://、trojan://、ss://）或非
+vmess://eyJ2IjoiMiIsInBzIjoi
+ss://YWVzLTI1Ni1nY206cGFzc3dvcmQ=@1.2.3.4:8388#香港01
+trojan://password@example.com:443?sni=example.com#日本02
+vless://uuid@example.com:443?type=ws&security=tls&path=%2Fws#美国03
+hysteria2://password@host:port
+vmess://、ss://、trojan://、vless://
+trojan://password@example.com:443?sni=example.com&allowInsecure=0#日本02
+vless://11111111-2222-3333-4444-555555555555@example.com:443?type=ws&security=tls&sni=example.com&path=%2Fws#美国03
 vmess://fwalhgsl7742%Ilaeufgo83q67faCSliw4yr8ooyfascbfl4iw7w4ygaljfow47agfwldjfksjdbvaiew84ypgauvfljskdfiowa874toawulfvjsdknfpa943ewfgwljfnaj;sglaeg8awpiofajw48fw4g0-g9eag0e8gaoj;gkasmga4ewg9
 vless://5w4gp8649wnaz7^&(*&GBLHB78gyliubo9&*Ouihjh^%T^&%FIvkyg&I^*&GuilOI&(PHjnlKUHOOU
